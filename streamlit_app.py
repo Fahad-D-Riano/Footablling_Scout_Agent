@@ -10,6 +10,7 @@ import streamlit as st
 import agent
 import feeds
 import openai_key
+from match_lab import match_lab
 from reports import GUIDANCE, candidate, evidence, match_insights, number, staff_report
 from scouting import FORMATIONS, POSITIONS, Comparison, Player, Unit, evaluate, player_report
 
@@ -364,9 +365,12 @@ def analyst(units: dict[str, Unit], context: tuple) -> agent.Brief | None:
 with st.sidebar:
     st.title("Touchline", icon=":material/sports_soccer:", anchor=False)
     st.caption("Squad planning & recruitment")
-    source = st.selectbox("Data source", ["Demo squads", "League results", "API-Football", "CSV upload"],
-                          key="source")
+    source = st.selectbox("Data source", ["Demo squads", "Match lab", "League results", "API-Football", "CSV upload"],
+                          key="source", bind="query-params")
 try:
+    if source == "Match lab":
+        match_lab()
+        st.stop()
     if source == "League results":
         league_view()
         st.stop()

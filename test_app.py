@@ -73,6 +73,55 @@ class DeskTests(unittest.TestCase):
             self.assertEqual(self.run_app().metric[1].value, "0.00")
             fetch.assert_called_once()
 
+    @patch("requests.sessions.Session.request", side_effect=AssertionError("Forecast must be offline"))
+    def test_match_lab_swaps_venue_replays_and_switches_leagues(self, _request):
+        app = self.run_app()
+        app.selectbox(key="source").select("Match lab")
+        self.run_app()
+        home, away = app.selectbox(key="lab_home").value, app.selectbox(key="lab_away").value
+        self.assertNotIn(home, app.selectbox(key="lab_away").options)
+        chances = [float(m.value.rstrip("%")) for m in app.main.metric]
+        self.assertAlmostEqual(sum(chances), 100, delta=0.16)
+        app.button(key="swap_venue").click()
+        self.assertEqual(self.run_app().selectbox(key="lab_home").value, away)
+        self.assertEqual(app.selectbox(key="lab_away").value, home)
+        self.assertLess(float(app.main.metric[2].value.rstrip("%")), chances[0])
+        app.segmented_control(key="lab_mode").set_value("Replay")
+        self.run_app()
+        self.assertFalse(app.info)
+        app.button(key="reveal").click()
+        self.assertIn("Full time", self.run_app().info[0].value)
+        app.selectbox(key="lab_league").select("La Liga")
+        self.assertNotIn(home, self.run_app().selectbox(key="lab_home").options)
+        self.assertFalse(app.info)
+        self.assertEqual(len(app.main.metric), 3)
+        self.saved_key.assert_not_called()
+
+    def test_missing_result_is_not_presented_as_a_replay(self):
+        self.app.query_params["source"] = "Match lab"
+        app = self.run_app()
+        app.selectbox(key="lab_league").select("Ligue 1")
+        app.segmented_control(key="lab_mode").set_value("Replay")
+        self.run_app().selectbox(key="lab_home").select("FC Nantes")
+        self.run_app().selectbox(key="lab_away").select("Toulouse FC")
+        self.assertIn("No recorded result", self.run_app().warning[0].value)
+        self.assertFalse(app.main.metric)
+        app.button(key="swap_venue").click()
+        self.assertEqual(len(self.run_app().main.metric), 3)
+
+    def test_model_report_opens_directly_and_agrees_with_backtest(self):
+        self.app.query_params["source"] = "Match lab"
+        app = self.run_app()
+        app.segmented_control(key="lab_mode").set_value("Model report")
+        self.run_app()
+        self.assertFalse(app.error)
+        self.assertEqual(app.main.metric[0].value, "1,751")
+        self.assertEqual(app.main.metric[1].value, "51.8%")
+        chart = app.echarts_chart[0]
+        reliability = chart.datasets[chart.spec["dataset"]["source"]["name"]]
+        self.assertEqual(reliability["Matches"].sum(), 1751)
+        self.assertIn("Elo logistic", app.table[0].value["Model"].tolist())
+
     def test_live_pool_can_add_and_clear_a_reserve_affiliate(self):
         first = Player("1", "Sam", "Senior FC", "North", "DEF", 700, {"interceptions": 12})
         reserve = Player("2", "Alex", "Senior FC", "Second", "MID", 800, {}, reserve=True)

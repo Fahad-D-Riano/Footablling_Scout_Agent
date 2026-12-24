@@ -229,9 +229,12 @@ def _date(value: object) -> str:
 
 
 def load_results(league: str, season: int) -> dict[str, list[Result]]:
-    data = request_json("OpenFootball", results_url(league, season))
+    return parse_results(request_json("OpenFootball", results_url(league, season)))
+
+
+def parse_results(data: object) -> dict[str, list[Result]]:
     results: dict[str, list[Result]] = defaultdict(list)
-    for match in _rows(data.get("matches")):
+    for match in _rows(_object(data).get("matches")):
         score = match.get("score")
         if isinstance(score, dict):
             score = score.get("ft")
