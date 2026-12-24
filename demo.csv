@@ -1,0 +1,61 @@
+uid,name,club,league,season,squad,role,minutes,goals,on_target,key_passes,tackles,interceptions,duels,duels_won,saves,conceded,yellow,red,fee_m
+H01,Max Renn,Harbour Athletic,Coastal Premier,2025,first,GK,2430,0,0,1,2,0,24,16,90,26,1,0,11
+H02,Sol Rowe,Harbour Athletic,Coastal Premier,2025,first,GK,630,0,0,0,1,0,7,5,19,7,0,0,3
+H03,Eli North,Harbour Athletic,Coastal Premier,2025,first,DEF,2700,1,3,14,57,50,240,123,0,0,3,0,22
+H04,Theo March,Harbour Athletic,Coastal Premier,2025,first,DEF,2430,1,4,17,42,39,200,105,0,0,4,0,24
+H05,Hugo Ames,Harbour Athletic,Coastal Premier,2025,first,DEF,2070,0,1,19,61,42,160,82,0,0,2,0,14
+H06,Ron Vale,Harbour Athletic,Coastal Premier,2025,first,DEF,1800,3,9,8,42,31,180,94,0,0,7,1,18
+H07,Ivo Mead,Harbour Athletic,Coastal Premier,2025,first,DEF,1440,1,3,12,37,28,130,69,0,0,1,0,16
+H08,Jai Penn,Harbour Athletic,Coastal Premier,2025,first,DEF,1260,0,3,16,32,24,100,54,0,0,2,0,10
+H09,Finn Hart,Harbour Athletic,Coastal Premier,2025,first,DEF,630,0,1,4,17,10,52,23,0,0,1,0,6
+H10,Owen Park,Harbour Athletic,Coastal Premier,2025,first,MID,2520,3,17,18,80,28,250,136,0,0,5,0,30
+H11,Tariq Bell,Harbour Athletic,Coastal Premier,2025,first,MID,2250,4,20,17,54,24,200,98,0,0,2,0,24
+H12,Sam Lark,Harbour Athletic,Coastal Premier,2025,first,MID,1890,1,7,12,54,19,183,91,0,0,3,0,18
+H13,Dan Hooper,Harbour Athletic,Coastal Premier,2025,first,MID,1440,3,13,12,42,18,161,88,0,0,1,0,17
+H14,Teo Flores,Harbour Athletic,Coastal Premier,2025,first,MID,990,2,5,8,28,11,107,46,0,0,4,0,12
+H15,Cal Devlin,Harbour Athletic,Coastal Premier,2025,first,FWD,2520,8,34,21,16,7,200,89,0,0,2,0,29
+H16,Alex Quill,Harbour Athletic,Coastal Premier,2025,first,FWD,2340,7,28,18,24,7,210,97,0,0,3,0,25
+H17,Matt Searle,Harbour Athletic,Coastal Premier,2025,first,FWD,2160,6,25,28,21,8,190,82,0,0,1,0,22
+H18,Emil Grey,Harbour Athletic,Coastal Premier,2025,first,FWD,1620,5,20,12,11,4,127,57,0,0,0,0,16
+HR1,Jay Byrne,Harbour Athletic,Coastal B,2025,reserve,GK,1350,0,0,0,1,1,12,10,48,16,1,0,
+HR2,Isa Reed,Harbour Athletic,Coastal B,2025,reserve,DEF,1170,1,2,5,28,19,91,49,0,0,3,0,
+HR3,Noel Idris,Harbour Athletic,Coastal B,2025,reserve,MID,1440,5,17,36,30,14,131,69,0,0,2,0,
+HR4,Lee Moss,Harbour Athletic,Coastal B,2025,reserve,FWD,990,3,10,12,10,3,87,39,0,0,0,0,
+HR5,Nico Page,Harbour Athletic,Coastal B,2025,reserve,FWD,270,4,6,4,3,1,27,14,0,0,1,0,
+K01,Joe Birch,Kingsport FC,Coastal Premier,2025,first,GK,2430,0,0,0,2,1,20,15,80,30,1,0,14
+K02,Liam Shaw,Kingsport FC,Coastal Premier,2025,first,GK,630,0,0,0,0,0,6,4,21,9,0,0,4
+K03,Ruben Trent,Kingsport FC,Coastal Premier,2025,first,DEF,2700,2,7,15,51,42,250,150,0,0,3,0,27
+K04,Charlie Green,Kingsport FC,Coastal Premier,2025,first,DEF,2520,2,6,24,60,31,200,130,0,0,1,0,33
+K05,Adam Kemp,Kingsport FC,Coastal Premier,2025,first,DEF,2250,1,4,16,58,36,210,122,0,0,4,0,22
+K06,Raul Creek,Kingsport FC,Coastal Premier,2025,first,DEF,1890,0,2,9,45,20,172,102,0,0,3,0,18
+K07,Tom Weeks,Kingsport FC,Coastal Premier,2025,first,DEF,1620,1,6,18,43,21,148,92,0,0,3,0,12
+K08,Harvey Mills,Kingsport FC,Coastal Premier,2025,first,MID,2520,6,17,61,52,22,196,110,0,0,1,0,48
+K09,Omar Reed,Kingsport FC,Coastal Premier,2025,first,MID,2250,4,14,47,46,23,184,88,0,0,6,0,28
+K10,Leo Cole,Kingsport FC,Coastal Premier,2025,first,MID,2070,4,9,39,51,22,185,96,0,0,4,0,24
+K11,Drew Fox,Kingsport FC,Coastal Premier,2025,first,MID,1800,3,11,27,50,16,166,78,0,0,3,0,19
+K12,Kai Bridges,Kingsport FC,Coastal Premier,2025,first,FWD,2610,18,46,37,18,5,215,93,0,0,2,0,47
+K13,Nick Brant,Kingsport FC,Coastal Premier,2025,first,FWD,2250,13,32,30,20,7,190,86,0,0,2,0,29
+K14,Will Nash,Kingsport FC,Coastal Premier,2025,first,FWD,2070,10,29,29,14,6,176,82,0,0,1,0,17
+V01,Marc Lago,Valleverde,Liga del Sol,2025,first,GK,3060,0,0,0,1,1,27,19,92,39,1,0,22
+V02,Pol Vega,Valleverde,Liga del Sol,2025,first,DEF,2790,2,5,12,59,36,241,141,0,0,5,0,26
+V03,Dani Alto,Valleverde,Liga del Sol,2025,first,DEF,2610,0,3,24,67,43,230,140,0,0,3,0,29
+V04,Felix Mora,Valleverde,Liga del Sol,2025,first,DEF,2340,1,3,17,58,27,201,132,0,0,2,0,30
+V05,Alan Rios,Valleverde,Liga del Sol,2025,first,DEF,2160,1,2,23,41,33,189,98,0,0,6,0,17
+V06,Manu Vidal,Valleverde,Liga del Sol,2025,first,MID,2700,6,17,60,56,26,235,126,0,0,4,0,31
+V07,Gael Duran,Valleverde,Liga del Sol,2025,first,MID,2430,3,9,43,70,28,227,103,0,0,3,0,24
+V08,David Oli,Valleverde,Liga del Sol,2025,first,MID,2250,2,7,32,49,19,205,101,0,0,2,0,21
+V09,Alba Costa,Valleverde,Liga del Sol,2025,first,MID,1710,5,15,42,38,18,133,68,0,0,2,0,27
+V10,Rui Navas,Valleverde,Liga del Sol,2025,first,FWD,2520,19,45,25,24,6,205,91,0,0,2,0,24
+V11,Tomas Luna,Valleverde,Liga del Sol,2025,first,FWD,2250,11,30,28,17,6,192,89,0,0,1,0,19
+V12,Joel Pena,Valleverde,Liga del Sol,2025,first,FWD,2070,10,28,23,21,8,166,83,0,0,3,0,16
+N01,Lars Dorn,Nordstadt,Nord Liga,2025,first,GK,3060,0,0,0,1,0,29,21,104,33,0,0,29
+N02,Paul Lind,Nordstadt,Nord Liga,2025,first,DEF,2790,2,4,18,74,41,238,148,0,0,3,0,33
+N03,Jan Berg,Nordstadt,Nord Liga,2025,first,DEF,2520,1,6,20,62,34,221,123,0,0,5,0,21
+N04,Adam Wolff,Nordstadt,Nord Liga,2025,first,DEF,2340,1,3,17,58,31,203,129,0,0,3,0,23
+N05,Luka Bach,Nordstadt,Nord Liga,2025,first,DEF,2160,1,2,23,41,33,189,109,0,0,2,0,17
+N06,Max Busch,Nordstadt,Nord Liga,2025,first,MID,2700,6,17,46,76,26,235,140,0,0,3,0,32
+N07,Jakub Horn,Nordstadt,Nord Liga,2025,first,MID,2430,4,15,52,56,21,204,110,0,0,1,0,23
+N08,Emil Stark,Nordstadt,Nord Liga,2025,first,MID,2250,3,9,32,51,24,197,102,0,0,3,0,16
+N09,Karl Sommer,Nordstadt,Nord Liga,2025,first,FWD,2610,21,46,24,16,7,211,94,0,0,2,0,
+N10,Milan Stahl,Nordstadt,Nord Liga,2025,first,FWD,2340,14,39,31,19,7,185,86,0,0,2,0,35
+N11,Nils Frei,Nordstadt,Nord Liga,2025,first,FWD,2070,11,34,25,15,9,166,77,0,0,3,0,14
